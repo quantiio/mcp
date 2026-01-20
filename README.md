@@ -6,7 +6,7 @@ MCP server to query your data warehouse (BigQuery, Snowflake, Redshift, Azure Sy
 
 - **Natural Language to SQL**: Ask questions in plain language, get SQL queries executed on your data warehouse
 - **Multi-platform Support**: Works with BigQuery, Snowflake, Redshift, and Azure Synapse
-- **AI Assistant Compatible**: Connect to Claude, ChatGPT, Microsoft Copilot, or Google Gemini
+- **AI Assistant Compatible**: Connect to Claude, ChatGPT, Gemini, Le Chat, or Copilot
 - **Schema Discovery**: Automatic schema detection and context building via RAG
 - **Use Case Library**: Save and reuse your favorite analyses
 - **Secure**: OAuth 2.0 authentication, read-only queries, per-project access control
@@ -22,9 +22,10 @@ https://ai.quanti.io/mcp
 ### Setup Guides
 
 - [ChatGPT Setup](docs/chatgpt.md)
-- [Microsoft Copilot Setup](docs/copilot.md)
 - [Claude Desktop Setup](docs/claude.md)
 - [Google Gemini Setup](docs/gemini.md)
+- [Mistral Le Chat Setup](docs/lechat.md)
+- [Microsoft Copilot Setup](docs/copilot.md)
 
 ## Available Tools
 
@@ -79,7 +80,7 @@ Quanti connects to 50+ marketing data sources including:
 
 - Quanti account with access to at least one project
 - Data warehouse with indexed schema (BigQuery, Snowflake, Redshift, or Azure Synapse)
-- AI assistant with MCP support (ChatGPT Plus/Team, Claude, Copilot Studio, Gemini)
+- AI assistant with MCP support (ChatGPT, Claude, Gemini, Le Chat, Copilot)
 
 ## MCP Protocol
 
