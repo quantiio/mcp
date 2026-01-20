@@ -1,6 +1,6 @@
 {
   "$schema": "https://cdn.jsdelivr.net/npm/@anthropic/mcp-server-schema@0.0.1/dist/schema.json",
-  "name": "quanti",
+  "name": "io.quanti/mcp-server",
   "display_name": "Quanti",
   "description": "Query your data warehouse (BigQuery, Snowflake, Redshift, Azure Synapse) with natural language. Connect your AI assistant to your marketing data.",
   "version": "1.0.0",
