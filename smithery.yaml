@@ -1,0 +1,80 @@
+# Smithery.ai configuration for Quanti MCP Server
+# https://smithery.ai/docs/config
+
+name: quanti
+title: Quanti - Data Warehouse Query Assistant
+description: |
+  Query your data warehouse (BigQuery, Snowflake, Redshift, Azure Synapse) with natural language.
+  Connect your AI assistant to your marketing data and get instant SQL insights.
+
+version: 1.0.0
+
+# Remote server configuration (no local installation needed)
+server:
+  type: remote
+  url: https://ai.quanti.io/mcp
+  transport: http
+
+# Authentication
+auth:
+  type: oauth2
+  discovery: dynamic
+
+# Metadata
+vendor: Quanti
+homepage: https://quanti.io
+documentation: https://docs.quanti.io
+repository: https://github.com/quanti-io/mcp
+license: MIT
+
+# Categories for discovery
+categories:
+  - data
+  - analytics
+  - marketing
+  - sql
+
+# Tags for search
+tags:
+  - bigquery
+  - snowflake
+  - redshift
+  - azure-synapse
+  - data-warehouse
+  - marketing-analytics
+  - natural-language-query
+
+# Features
+features:
+  - Natural language to SQL conversion
+  - Multi data warehouse support (BigQuery, Snowflake, Redshift, Azure Synapse)
+  - Schema discovery via RAG
+  - Use case library for saved analyses
+  - OAuth 2.0 authentication
+  - Read-only query execution
+
+# Supported AI assistants
+integrations:
+  - chatgpt
+  - claude
+  - copilot
+  - gemini
+
+# Tools exposed by the server
+tools:
+  - name: list_projects
+    description: List your accessible Quanti projects
+  - name: get_project_context
+    description: Get project context (connectors, datasets, date ranges)
+  - name: get_schema_context
+    description: Build schema context for your question using RAG
+  - name: execute_query
+    description: Execute read-only SQL queries on your data warehouse
+  - name: get_use_cases
+    description: Search for relevant use case templates
+  - name: list_my_use_cases
+    description: List your personal saved analyses
+  - name: create_use_case
+    description: Save an analysis for reuse
+  - name: collect_feedback
+    description: Provide feedback on query results

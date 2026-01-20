@@ -1,0 +1,91 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/npm/@anthropic/mcp-server-schema@0.0.1/dist/schema.json",
+  "name": "quanti",
+  "display_name": "Quanti",
+  "description": "Query your data warehouse (BigQuery, Snowflake, Redshift, Azure Synapse) with natural language. Connect your AI assistant to your marketing data.",
+  "version": "1.0.0",
+  "vendor": {
+    "name": "Quanti",
+    "url": "https://quanti.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quanti-io/mcp"
+  },
+  "homepage": "https://quanti.io",
+  "documentation": "https://docs.quanti.io",
+  "license": "MIT",
+  "categories": [
+    "data",
+    "analytics",
+    "marketing",
+    "sql",
+    "business-intelligence"
+  ],
+  "tags": [
+    "bigquery",
+    "snowflake",
+    "redshift",
+    "azure-synapse",
+    "data-warehouse",
+    "marketing-analytics",
+    "sql",
+    "natural-language-query"
+  ],
+  "remotes": {
+    "production": {
+      "transportType": "http",
+      "url": "https://ai.quanti.io/mcp"
+    }
+  },
+  "authentication": {
+    "type": "oauth2",
+    "discovery": "dynamic"
+  },
+  "tools": [
+    {
+      "name": "list_projects",
+      "description": "List your accessible Quanti projects"
+    },
+    {
+      "name": "get_project_context",
+      "description": "Get project context including connectors, datasets, and date ranges"
+    },
+    {
+      "name": "get_schema_context",
+      "description": "Build schema context for your question using RAG-based retrieval"
+    },
+    {
+      "name": "execute_query",
+      "description": "Execute read-only SQL queries on your data warehouse"
+    },
+    {
+      "name": "get_use_cases",
+      "description": "Search for relevant use case templates"
+    },
+    {
+      "name": "list_my_use_cases",
+      "description": "List your personal saved analyses"
+    },
+    {
+      "name": "list_project_use_cases",
+      "description": "List team shared analyses"
+    },
+    {
+      "name": "create_use_case",
+      "description": "Save an analysis for reuse"
+    },
+    {
+      "name": "update_use_case",
+      "description": "Update an existing use case"
+    },
+    {
+      "name": "delete_use_case",
+      "description": "Delete a use case"
+    },
+    {
+      "name": "collect_feedback",
+      "description": "Provide feedback on query results"
+    }
+  ]
+}
